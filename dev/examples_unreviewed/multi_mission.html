@@ -37,8 +37,8 @@
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="../_static/version_switcher.css?v=516df71e" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=3683e473" />
+    <link rel="stylesheet" type="text/css" href="../_static/version_switcher.css?v=516df71e" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -797,9 +797,9 @@
   'aircraft:wing:mass  15288.0  lbm
   'aircraft:wing:wetted_area  2423.02  ft**2
   'mission:takeoff:lift_over_drag  17.35  unitless
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>The following variables have been overridden by the aircraft definition:
+
+
+The following variables have been overridden by the aircraft definition:
   'aircraft:design:landing_to_takeoff_mass_ratio  0.84  unitless
   'aircraft:engine:mass  [8071.35]  lbm
   'aircraft:fuel:auxiliary_fuel_mass_capacity  0.0  lbm
@@ -831,12 +831,12 @@ Total number of inequality constraints...............:      124
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Number of Iterations....: 45
 
                                    (scaled)                 (unscaled)
-Objective...............:   1.7361570208899735e+02    2.5517140288904084e+04
-Dual infeasibility......:   8.2073879061018383e-10    1.2062795362720111e-07
-Constraint violation....:   1.0523429296636425e-11    1.0523429296636425e-11
+Objective...............:   1.7361570208899732e+02    2.5517140288904080e+04
+Dual infeasibility......:   8.2071569797127163e-10    1.2062455959025819e-07
+Constraint violation....:   1.0521980148596606e-11    1.0521980148596606e-11
 Variable bound violation:   2.1964623897474667e-08    2.1964623897474667e-08
-Complementarity.........:   6.1853509164825026e-08    9.0909097030335863e-06
-Overall NLP error.......:   6.1853509164825026e-08    9.0909097030335863e-06
+Complementarity.........:   6.1853509164801600e-08    9.0909097030301440e-06
+Overall NLP error.......:   6.1853509164801600e-08    9.0909097030301440e-06
 
 
 Number of objective function evaluations             = 85
@@ -846,7 +846,7 @@ Number of inequality constraint evaluations          = 85
 Number of equality constraint Jacobian evaluations   = 50
 Number of inequality constraint Jacobian evaluations = 50
 Number of Lagrangian Hessian evaluations             = 0
-Total seconds in IPOPT                               = 28.805
+Total seconds in IPOPT                               = 18.654
 
 EXIT: Optimal Solution Found.
 </pre></div>
@@ -1043,9 +1043,6 @@ prob.model.mission2.list_vars(val=True, units=True, print_arrays=False)
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Warning: Design range 2960.0 differs from target_range 1906.0 (NM).
-</pre></div>
-</div>
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>The following variables have been overridden by the aircraft definition:
   'aircraft:design:landing_to_takeoff_mass_ratio  0.84  unitless
   'aircraft:engine:mass  [8071.35]  lbm
@@ -1062,6 +1059,9 @@ prob.model.mission2.list_vars(val=True, units=True, print_arrays=False)
   'aircraft:wing:mass  15288.0  lbm
   'aircraft:wing:wetted_area  2423.02  ft**2
   'mission:takeoff:lift_over_drag  17.35  unitless
+</pre></div>
+</div>
+<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Warning: Design range 2960.0 differs from target_range 1906.0 (NM).
 </pre></div>
 </div>
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>The following variables have been overridden by the aircraft definition:
@@ -1116,12 +1116,12 @@ Total number of inequality constraints...............:      124
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Number of Iterations....: 45
 
                                    (scaled)                 (unscaled)
-Objective...............:   1.7361570208899715e+02    2.5517140288904055e+04
-Dual infeasibility......:   8.2079208131536584e-10    1.2063578602014635e-07
-Constraint violation....:   1.0521974638528014e-11    1.0521974638528014e-11
+Objective...............:   1.7361570208899727e+02    2.5517140288904073e+04
+Dual infeasibility......:   8.2075655417857783e-10    1.2063056442484951e-07
+Constraint violation....:   1.0521248686990956e-11    1.0521248686990956e-11
 Variable bound violation:   2.1964623897474667e-08    2.1964623897474667e-08
-Complementarity.........:   6.1853509164816556e-08    9.0909097030323429e-06
-Overall NLP error.......:   6.1853509164816556e-08    9.0909097030323429e-06
+Complementarity.........:   6.1853509164815484e-08    9.0909097030321854e-06
+Overall NLP error.......:   6.1853509164815484e-08    9.0909097030321854e-06
 
 
 Number of objective function evaluations             = 85
@@ -1131,7 +1131,7 @@ Number of inequality constraint evaluations          = 85
 Number of equality constraint Jacobian evaluations   = 50
 Number of inequality constraint Jacobian evaluations = 50
 Number of Lagrangian Hessian evaluations             = 0
-Total seconds in IPOPT                               = 28.438
+Total seconds in IPOPT                               = 18.398
 
 EXIT: Optimal Solution Found.
 </pre></div>
