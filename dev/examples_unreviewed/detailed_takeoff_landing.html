@@ -37,8 +37,8 @@
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=3683e473" />
     <link rel="stylesheet" type="text/css" href="../_static/version_switcher.css?v=516df71e" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=3683e473" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -1011,7 +1011,7 @@ Aviary internally handles the connections for Mach and altitude between the phas
   'mission:takeoff:lift_over_drag  17.354  unitless
 </pre></div>
 </div>
-<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/home/runner/work/om-Aviary/om-Aviary/.openmdao-pixi/.pixi/envs/py313/lib/python3.13/site-packages/openmdao/core/driver.py:1454: DriverWarning:pyOptSparseDriver: constraint(s) ['mission:constraints:excess_fuel_mass_capacity'] do not depend on any design variables. Please check your problem formulation.
+<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/home/runner/work/om-Aviary/om-Aviary/.openmdao-pixi/.pixi/envs/py313/lib/python3.13/site-packages/openmdao/core/driver.py:1537: DriverWarning:pyOptSparseDriver: constraint(s) ['mission:constraints:excess_fuel_mass_capacity'] do not depend on any design variables. Please check your problem formulation.
 </pre></div>
 </div>
 <div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/home/runner/work/om-Aviary/om-Aviary/.openmdao-pixi/.pixi/envs/py313/lib/python3.13/site-packages/openmdao/core/total_jac.py:1925: DerivativesWarning:The following constraints or objectives cannot be impacted by the design variables of the problem at the current design point:
@@ -1032,12 +1032,12 @@ Total number of inequality constraints...............:       46
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Number of Iterations....: 67
 
                                    (scaled)                 (unscaled)
-Objective...............:   1.0885410719633566e+02    1.0885410719633566e+02
-Dual infeasibility......:   3.4177580710004207e-07    3.4177580710004207e-07
-Constraint violation....:   3.5126817010677768e-10    3.5126817010677768e-10
+Objective...............:   1.0885410719633323e+02    1.0885410719633323e+02
+Dual infeasibility......:   3.5153674815546765e-07    3.5153674815546765e-07
+Constraint violation....:   3.5125689024084748e-10    3.5125689024084748e-10
 Variable bound violation:   8.1136135587911440e-09    8.1136135587911440e-09
-Complementarity.........:   1.4426661822524085e-07    1.4426661822524085e-07
-Overall NLP error.......:   3.4177580710004207e-07    3.4177580710004207e-07
+Complementarity.........:   1.4426662197136797e-07    1.4426662197136797e-07
+Overall NLP error.......:   3.5153674815546765e-07    3.5153674815546765e-07
 
 
 Number of objective function evaluations             = 75
@@ -1047,7 +1047,7 @@ Number of inequality constraint evaluations          = 75
 Number of equality constraint Jacobian evaluations   = 70
 Number of inequality constraint Jacobian evaluations = 70
 Number of Lagrangian Hessian evaluations             = 0
-Total seconds in IPOPT                               = 22.860
+Total seconds in IPOPT                               = 28.285
 
 EXIT: Optimal Solution Found.
 </pre></div>
@@ -1129,7 +1129,7 @@ rotate VELOCITY End  : 132.28
 rotate Time Start    : 21.94
 rotate Time End      : 22.85
 *****    Phase: BC    *****
-BC ALTITUDE Start: 0.00
+BC ALTITUDE Start: -0.00
 BC ALTITUDE End  : 50.00
 BC DISTANCE Start: 2604.45
 BC DISTANCE End  : 3746.51
@@ -1440,7 +1440,7 @@ P3 corresponds to the microphone location used for acoustic certification.</p>
 Warning: Sizing mission does not include a target range.
 </pre></div>
 </div>
-<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/home/runner/work/om-Aviary/om-Aviary/.openmdao-pixi/.pixi/envs/py313/lib/python3.13/site-packages/openmdao/core/driver.py:1454: DriverWarning:pyOptSparseDriver: constraint(s) ['mission:constraints:excess_fuel_mass_capacity'] do not depend on any design variables. Please check your problem formulation.
+<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/home/runner/work/om-Aviary/om-Aviary/.openmdao-pixi/.pixi/envs/py313/lib/python3.13/site-packages/openmdao/core/driver.py:1537: DriverWarning:pyOptSparseDriver: constraint(s) ['mission:constraints:excess_fuel_mass_capacity'] do not depend on any design variables. Please check your problem formulation.
 </pre></div>
 </div>
 <div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/home/runner/work/om-Aviary/om-Aviary/.openmdao-pixi/.pixi/envs/py313/lib/python3.13/site-packages/openmdao/core/total_jac.py:1925: DerivativesWarning:The following constraints or objectives cannot be impacted by the design variables of the problem at the current design point:
@@ -1476,7 +1476,7 @@ Number of inequality constraint evaluations          = 59
 Number of equality constraint Jacobian evaluations   = 45
 Number of inequality constraint Jacobian evaluations = 45
 Number of Lagrangian Hessian evaluations             = 0
-Total seconds in IPOPT                               = 8.159
+Total seconds in IPOPT                               = 10.817
 
 EXIT: Optimal Solution Found.
 </pre></div>

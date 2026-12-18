@@ -37,8 +37,8 @@
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=3683e473" />
     <link rel="stylesheet" type="text/css" href="../_static/version_switcher.css?v=516df71e" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=3683e473" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -725,6 +725,10 @@ Later in this example, we increase this order which will allow the optimizer to 
   'mission:takeoff:lift_over_drag  17.354  unitless
 </pre></div>
 </div>
+<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/home/runner/work/om-Aviary/om-Aviary/.openmdao-pixi/.pixi/envs/py313/lib/python3.13/site-packages/openmdao/core/total_jac.py:1953: DerivativesWarning:The following design variables have no impact on the constraints or objective at the current design point:
+  traj.climb_1.t_initial, inds=[0]
+</pre></div>
+</div>
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Total number of variables............................:      120
                      variables with only lower bounds:      111
                 variables with lower and upper bounds:        9
@@ -736,19 +740,15 @@ Total number of inequality constraints...............:       27
         inequality constraints with only upper bounds:        0
 </pre></div>
 </div>
-<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/home/runner/work/om-Aviary/om-Aviary/.openmdao-pixi/.pixi/envs/py313/lib/python3.13/site-packages/openmdao/core/total_jac.py:1953: DerivativesWarning:The following design variables have no impact on the constraints or objective at the current design point:
-  traj.climb_1.t_initial, inds=[0]
-</pre></div>
-</div>
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Number of Iterations....: 30
 
                                    (scaled)                 (unscaled)
 Objective...............:   2.5497022068118356e+00    2.5497022068118356e+00
-Dual infeasibility......:   3.4543102511442822e-07    3.4543102511442822e-07
-Constraint violation....:   6.6094617872406095e-08    6.6094617872406095e-08
+Dual infeasibility......:   3.4543095608932245e-07    3.4543095608932245e-07
+Constraint violation....:   6.6094618172025365e-08    6.6094618172025365e-08
 Variable bound violation:   0.0000000000000000e+00    0.0000000000000000e+00
-Complementarity.........:   2.9554747908887195e-07    2.9554747908887195e-07
-Overall NLP error.......:   3.4543102511442822e-07    3.4543102511442822e-07
+Complementarity.........:   2.9554747908885745e-07    2.9554747908885745e-07
+Overall NLP error.......:   3.4543095608932245e-07    3.4543095608932245e-07
 
 
 Number of objective function evaluations             = 47
@@ -758,7 +758,7 @@ Number of inequality constraint evaluations          = 47
 Number of equality constraint Jacobian evaluations   = 34
 Number of inequality constraint Jacobian evaluations = 34
 Number of Lagrangian Hessian evaluations             = 0
-Total seconds in IPOPT                               = 5.209
+Total seconds in IPOPT                               = 6.328
 
 EXIT: Optimal Solution Found.
 </pre></div>
@@ -799,7 +799,7 @@ However, we see that the optimizer chose to decrease the Mach number during the 
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>10204.477557819226
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>10204.47755781922
 </pre></div>
 </div>
 </div>
@@ -812,7 +812,7 @@ However, we see that the optimizer chose to decrease the Mach number during the 
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>22497.022068116414
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>22497.022068116403
 </pre></div>
 </div>
 </div>
@@ -896,6 +896,10 @@ We’ll use the same <code class="docutils literal notranslate"><span class="pre
 <div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Warning: Design range 3500.0 differs from target_range 1915.0 (NM).
 </pre></div>
 </div>
+<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/home/runner/work/om-Aviary/om-Aviary/.openmdao-pixi/.pixi/envs/py313/lib/python3.13/site-packages/openmdao/core/total_jac.py:1953: DerivativesWarning:The following design variables have no impact on the constraints or objective at the current design point:
+  traj.climb_1.t_initial, inds=[0]
+</pre></div>
+</div>
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Total number of variables............................:      120
                      variables with only lower bounds:      111
                 variables with lower and upper bounds:        9
@@ -907,19 +911,15 @@ Total number of inequality constraints...............:       27
         inequality constraints with only upper bounds:        0
 </pre></div>
 </div>
-<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/home/runner/work/om-Aviary/om-Aviary/.openmdao-pixi/.pixi/envs/py313/lib/python3.13/site-packages/openmdao/core/total_jac.py:1953: DerivativesWarning:The following design variables have no impact on the constraints or objective at the current design point:
-  traj.climb_1.t_initial, inds=[0]
-</pre></div>
-</div>
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Number of Iterations....: 30
 
                                    (scaled)                 (unscaled)
-Objective...............:   2.5637091715727527e+00    2.5637091715727527e+00
-Dual infeasibility......:   2.6154610193513179e-07    2.6154610193513179e-07
-Constraint violation....:   6.3678556519794859e-08    6.3678556519794859e-08
+Objective...............:   2.5637091715727554e+00    2.5637091715727554e+00
+Dual infeasibility......:   2.6154595090501006e-07    2.6154595090501006e-07
+Constraint violation....:   6.3678556220175588e-08    6.3678556220175588e-08
 Variable bound violation:   0.0000000000000000e+00    0.0000000000000000e+00
-Complementarity.........:   3.9200834493917981e-07    3.9200834493917981e-07
-Overall NLP error.......:   3.9200834493917981e-07    3.9200834493917981e-07
+Complementarity.........:   3.9200834493915048e-07    3.9200834493915048e-07
+Overall NLP error.......:   3.9200834493915048e-07    3.9200834493915048e-07
 
 
 Number of objective function evaluations             = 47
@@ -929,7 +929,7 @@ Number of inequality constraint evaluations          = 47
 Number of equality constraint Jacobian evaluations   = 34
 Number of inequality constraint Jacobian evaluations = 34
 Number of Lagrangian Hessian evaluations             = 0
-Total seconds in IPOPT                               = 4.920
+Total seconds in IPOPT                               = 6.163
 
 EXIT: Optimal Solution Found.
 </pre></div>
@@ -957,7 +957,7 @@ Let’s take a look at the fuel burn value:</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>10268.012081243342
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>10268.012081243336
 </pre></div>
 </div>
 </div>
@@ -1012,6 +1012,10 @@ We’ll use the original aircraft configuration for this run.</p>
 <div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Warning: Design range 3500.0 differs from target_range 1915.0 (NM).
 </pre></div>
 </div>
+<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/home/runner/work/om-Aviary/om-Aviary/.openmdao-pixi/.pixi/envs/py313/lib/python3.13/site-packages/openmdao/core/total_jac.py:1953: DerivativesWarning:The following design variables have no impact on the constraints or objective at the current design point:
+  traj.climb_1.t_initial, inds=[0]
+</pre></div>
+</div>
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Total number of variables............................:      124
                      variables with only lower bounds:      111
                 variables with lower and upper bounds:       13
@@ -1023,19 +1027,15 @@ Total number of inequality constraints...............:       27
         inequality constraints with only upper bounds:        0
 </pre></div>
 </div>
-<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/home/runner/work/om-Aviary/om-Aviary/.openmdao-pixi/.pixi/envs/py313/lib/python3.13/site-packages/openmdao/core/total_jac.py:1953: DerivativesWarning:The following design variables have no impact on the constraints or objective at the current design point:
-  traj.climb_1.t_initial, inds=[0]
-</pre></div>
-</div>
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Number of Iterations....: 50
 
                                    (scaled)                 (unscaled)
-Objective...............:   2.5146619010907862e+00    2.5146619010907862e+00
-Dual infeasibility......:   2.4109328632640373e-03    2.4109328632640373e-03
-Constraint violation....:   6.1186563313183729e-08    6.1186563313183729e-08
+Objective...............:   2.5146619030805306e+00    2.5146619030805306e+00
+Dual infeasibility......:   2.4116101508264700e-03    2.4116101508264700e-03
+Constraint violation....:   6.1208758935134894e-08    6.1208758935134894e-08
 Variable bound violation:   0.0000000000000000e+00    0.0000000000000000e+00
-Complementarity.........:   1.0000000000000003e-05    1.0000000000000003e-05
-Overall NLP error.......:   2.4109328632640373e-03    2.4109328632640373e-03
+Complementarity.........:   1.0000000000000001e-05    1.0000000000000001e-05
+Overall NLP error.......:   2.4116101508264700e-03    2.4116101508264700e-03
 
 
 Number of objective function evaluations             = 91
@@ -1045,7 +1045,7 @@ Number of inequality constraint evaluations          = 91
 Number of equality constraint Jacobian evaluations   = 51
 Number of inequality constraint Jacobian evaluations = 51
 Number of Lagrangian Hessian evaluations             = 0
-Total seconds in IPOPT                               = 9.035
+Total seconds in IPOPT                               = 11.196
 
 EXIT: Maximum Number of Iterations Exceeded.
 </pre></div>
@@ -1073,7 +1073,7 @@ Aviary run failed. See the dashboard for more details.
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>10045.537404643626
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>10045.537413668944
 </pre></div>
 </div>
 </div>
